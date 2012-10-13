@@ -1,12 +1,12 @@
-# Welcome to the Ardor3D Wiki main page.
+## Welcome to the Ardor3D Wiki main page.
 
 Ardor3D is a professionally oriented, open source, Java based 3D engine brought to you by [Ardor Labs](http://www.ardorlabs.com).
 
-## Where are we going today...
+### Where are we going today...
 
 1. [Getting Started] (GettingStarted) - How to get yourself set up to develop with Ardor3D.
 2. [Your First Steps] (YourFirstSteps) - A few "Hello World" Ardor3D examples.
-3. [Ardor3DLayout Layout of the Ardor3D] - A general overview of how the Ardor3D API is constructed, and how it works.
+3. [Layout of the Ardor3D] (Ardor3DLayout) - A general overview of how the Ardor3D API is constructed, and how it works.
 4. [The FAQs] (FAQs) - Frequently Asked Questions about Ardor3D.
 5. [Code Tutorials] (CodeTutorials) - Step by Step tutorials on various Ardor3D related coding topics.
 6. [Ardor3D Pipeline] (Pipeline) - Getting art assets into your Ardor3D game/app.
