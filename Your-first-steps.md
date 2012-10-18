@@ -56,62 +56,110 @@ This is should open up a helpful Window listing all the available examples. This
 ## Let's look at some code
 Let's take a look at the source code of **BoxExample**.
 Its source code is located in the package: **com.ardor3d.example.basic** The file is called **BoxExample.java**  
-`
-public class BoxExample extends ExampleBase {
 
-    /** Keep a reference to the box to be able to rotate it each frame. */
-    private Mesh box;
-
-    /** Rotation matrix for the spinning box. */
-    private final Matrix3 rotate = new Matrix3();
-
-    /** Angle of rotation for the box. */
-    private double angle = 0;
-
-    /** Axis to rotate the box around. */
-    private final Vector3 axis = new Vector3(1, 1, 0.5f).normalizeLocal();
-
-    public static void main(final String[] args) {
-        start(BoxExample.class);
+    public class BoxExample extends ExampleBase {
+ 
+        /** Keep a reference to the box to be able to rotate it each frame. */
+        private Mesh box;
+ 
+        /** Rotation matrix for the spinning box. */
+        private final Matrix3 rotate = new Matrix3();
+ 
+        /** Angle of rotation for the box. */
+        private double angle = 0;
+ 
+        /** Axis to rotate the box around. */
+        private final Vector3 axis = new Vector3(1, 1, 0.5f).normalizeLocal();
+ 
+        public static void main(final String[] args) {
+            start(BoxExample.class);
+        }
+ 
+        @Override
+        protected void updateExample(final ReadOnlyTimer timer) {
+            // Update the angle using the current tpf to rotate at a constant speed.
+            angle += timer.getTimePerFrame() * 50;
+            // Wrap the angle to keep it inside 0-360 range
+            angle %= 360;
+ 
+            // Update the rotation matrix using the angle and rotation axis.
+            rotate.fromAngleNormalAxis(angle * MathUtils.DEG_TO_RAD, axis);
+            // Update the box rotation using the rotation matrix.
+            box.setRotation(rotate);
+        }
+ 
+        @Override
+        protected void initExample() {
+            _canvas.setTitle("Box Example");
+ 
+            // Create a new box centered at (0,0,0) with width/height/depth of size 10.
+            box = new Box("Box", new Vector3(0, 0, 0), 5, 5, 5);
+            // Set a bounding box for frustum culling.
+            box.setModelBound(new BoundingBox());
+            // Move the box out from the camera 15 units.
+            box.setTranslation(new Vector3(0, 0, -15));
+            // Give the box some nice colors.
+            box.setRandomColors();
+            // Attach the box to the scenegraph root.
+            _root.attachChild(box);
+ 
+            // Add a texture to the box.
+            final TextureState ts = new TextureState();
+            ts.setTexture(TextureManager.load("images/ardor3d_white_256.jpg",  Texture.MinificationFilter.Trilinear, true));
+            box.setRenderState(ts);
+ 
+            // Add a material to the box, to show both vertex color and lighting/shading.
+            final MaterialState ms = new MaterialState();
+            ms.setColorMaterial(ColorMaterial.Diffuse);
+            box.setRenderState(ms);
+        }
     }
 
-    @Override
-    protected void updateExample(final ReadOnlyTimer timer) {
-        // Update the angle using the current tpf to rotate at a constant speed.
-        angle += timer.getTimePerFrame() * 50;
-        // Wrap the angle to keep it inside 0-360 range
-        angle %= 360;
+For detailed information about each instruction see the upcoming articles in Code Tutorials.
 
-        // Update the rotation matrix using the angle and rotation axis.
-        rotate.fromAngleNormalAxis(angle * MathUtils.DEG_TO_RAD, axis);
-        // Update the box rotation using the rotation matrix.
-        box.setRotation(rotate);
-    }
+## Your First Ardor3D Project
 
-    @Override
-    protected void initExample() {
-        _canvas.setTitle("Box Example");
+But for now let's just create our own project and change a few instructions:
 
-        // Create a new box centered at (0,0,0) with width/height/depth of size 10.
-        box = new Box("Box", new Vector3(0, 0, 0), 5, 5, 5);
-        // Set a bounding box for frustum culling.
-        box.setModelBound(new BoundingBox());
-        // Move the box out from the camera 15 units.
-        box.setTranslation(new Vector3(0, 0, -15));
-        // Give the box some nice colors.
-        box.setRandomColors();
-        // Attach the box to the scenegraph root.
-        _root.attachChild(box);
+1.     Create a new project in Eclipse: “File → New → Project…”
+1.     Select **Java Project**
+1.     You should see the Eclipse **New Java Project** wizard
+1.     Enter **MyFirstArdor3DProject** in the **Project name** field
+1.     Select **Create new project in workspace**
+1.     Select **Use an execution environment** and there select **JavaSE-1.6**
+1.     Click **Next** to go to the page **Java Settings**
+1.     Click on the tab **Projects** and add **all** 11 Ardor3D projects as listet prior.
+1.     Click **Finish**
 
-        // Add a texture to the box.
-        final TextureState ts = new TextureState();
-        ts.setTexture(TextureManager.load("images/ardor3d_white_256.jpg", Texture.MinificationFilter.Trilinear, true));
-        box.setRenderState(ts);
+You should now have a new project called **MyFirstArdor3DProject**.
+Now we will add a new class and copy the **BoxExample** source code into it and change it.
 
-        // Add a material to the box, to show both vertex color and lighting/shading.
-        final MaterialState ms = new MaterialState();
-        ms.setColorMaterial(ColorMaterial.Diffuse);
-        box.setRenderState(ms);
-    }
-}
-`
+1.     Right click on your new project, select “New → Class”
+1.     Enter **TorusExample** in the Name field
+1.     Enter **com.ardor3d.example.ExampleBase** in the Superclass field
+1.     **Deselect “Inherited abstract methods”** for this tutorial, to make things a bit easier.
+1.     Click **Finish**
+1.     Go back to or open the code of **BoxExample.java**
+1.     Copy all lines **inside** of public class BoxExample extends ExampleBase { …HERE… }
+1.     Paste into public class TorusExample extends ExampleBase { …HERE… }
+1.     Change the line: `start(BoxExample.class);” → “start(TorusExample.class);`
+1.     Change the line: `_canvas.setTitle(“Box Example”);” → “_canvas.setTitle(“Torus Example”);`
+1.     Change the line: `box = new Box(“Box”, new Vector3(0, 0, 0), 5, 5, 5);” → “box = new Torus("Torus", 16, 8, 1.0, 2.5);`
+1.     Add the import **com.ardor3d.scenegraph.shape.Torus**
+
+Now run the TorusExample by right clicking on TorusExample.java in the Package Explorer and select “Run as → Java Application”
+
+You should see a donut shaped object now instead of the former box.
+
+For some additional animation add this line
+
+`box.setScale(Math.sin(angle * MathUtils.DEG_TO_RAD));`
+
+just above
+
+`_box.setRotation(rotate);`
+
+**Congratulations, you have written your first Ardor3D program!**
+
+
+
