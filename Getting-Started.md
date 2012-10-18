@@ -1,4 +1,3 @@
-
 There are several ways to get a project started using Ardor3D, depending on whether you prefer to have the raw source, a pre-compiled binary, something bleeding edge, or something a bit more tested and proven.
 
 
@@ -6,7 +5,8 @@ There are several ways to get a project started using Ardor3D, depending on whet
 
 * [Getting Started with release builds](Getting Started with release builds). - Tested and stable, but not as many features as other options.
 * [Getting Started with nightly builds](Getting Started with nightly builds). - Less stable, but gives you access to new features sooner.
-* [Downloading the latest binaries from a Maven repository](https://github.com/Renanse/Ardor3D/wiki/Maven-Build)
+* [Downloading the latest binaries from a Maven repository](
+Maven Build)
 
 
 ## Bleeding Edge Source
