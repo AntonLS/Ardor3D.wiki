@@ -1,11 +1,11 @@
-* [What platforms does Ardor3D support?](https://github.com/Renanse/Ardor3D/wiki/FAQ's#What platforms does Ardor3D support?)
+* [What platforms does Ardor3D support?](#first)
 * What are Ardor3D's min specs
 * What third-party jars does Ardor3D need?
 * Can I embed an Ardor3D view into another application?
 * How is Ardor3D licensed?
 * [Can I load PNG and JPG textures?](https://github.com/Renanse/Ardor3D/wiki/FAQ's#Can I load PNG and JPG textures?)
 
-## [What platforms does Ardor3D support?]()
+## <a name="first">What platforms does Ardor3D support?</a>
 
 An Ardor3D based game or application can run on most computer platforms that support both Java and OpenGL such as Windows, Linux, Solaris and Mac OSX.
 
