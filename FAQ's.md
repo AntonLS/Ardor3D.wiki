@@ -26,6 +26,6 @@ Ardor3D is licensed under the opensource “libpng/zlib license”, a license us
 
 ## [Can I load PNG and JPG textures?]()
 
-Yes, just include the statement
-`AWTImageLoader.registerLoader();`
+Yes, just include the statement  
+`AWTImageLoader.registerLoader();`  
 Into your initialization code and add the ardor3d-awt.jar to the classpath.
