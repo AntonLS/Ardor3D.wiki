@@ -17,6 +17,6 @@
 
 Tutorial Sections:
 
-    Setting up Eclipse and Ardor3D using Maven (Josh)
-    Scenegraph Theory (Rikard)
-    …
+1.         Setting up Eclipse and Ardor3D using Maven (Josh)
+1.         Scenegraph Theory (Rikard)
+1.         …
