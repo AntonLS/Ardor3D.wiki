@@ -3,7 +3,7 @@
 * What third-party jars does Ardor3D need?
 * Can I embed an Ardor3D view into another application?
 * How is Ardor3D licensed?
-* Can I load PNG and JPG textures?
+* [Can I load PNG and JPG textures?](https://github.com/Renanse/Ardor3D/wiki/FAQ's#Can I load PNG and JPG textures?)
 
 ## What platforms does Ardor3D support?
 
