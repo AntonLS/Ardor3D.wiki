@@ -12,4 +12,4 @@ Having commit access in Ardor3D means having certain responsibilities. In partic
 
 **Question:** I want to contribute to Ardor 3D, but I'm not sure what to work on. What projects need doing? At what difficulty level do you estimate each of them to be?
 
-**Short Answer:** Here's a link to the wishlist of projects that we'd absolutely love for you to try your hand at - [Developers' Wishlist](Developers' Wishlist)
+**Short Answer:** Here's a link to the wishlist of projects that we'd absolutely love for you to try your hand at - [Developers' Wishlist](Developers'-Wishlist-of-Community-Contributions)
