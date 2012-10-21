@@ -17,7 +17,8 @@ The **Mesh** class also extends Spatial and is your general purpose scene graph 
 The **MeshData** class is a container for the various data buffers that can be used to construct scene geometry (currently: vertices, indices, normals, texture coordinates, tangents and vertex colors.) It can store this data as individual Java NIO buffers, or interleaved as a single data buffer (with a separate index buffer).
 
 Typically ****MeshData**** is used to describe a single contiguous type of geometry such as a set of triangles, a single triangle strip, a collection of lines, etc. but it also has two fields (indexLengths and indexModes) that can be used to indicate that the indices should be split into multiple geometries, each potentially composed of a different type of primitive.
-## ****Spatial**** - Notable Methods
+
+## **Spatial** - Notable Methods
 
 **draw(Renderer)**
 
