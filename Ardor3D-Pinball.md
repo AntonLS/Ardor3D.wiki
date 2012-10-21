@@ -2,10 +2,10 @@
 
 1.     Setting up an IDE to work with Ardor3D
 1.     Basic Scene Graph Theory
-1.     Canvas, CanvasRenderer, Scene, etc.
+1.     **Canvas**, **CanvasRenderer**, **Scene**, etc.
 1.     Simple Scene, managing the camera (move it around, zoom by moving or zoom by altering frustum.)
-1.     Mouse and Key input + Triggers
-1.     Mesh, MeshData, and RenderStates.
+1.     Mouse and Key input + **Triggers**
+1.     **Mesh**, **MeshData**, and **RenderState**'s.
 1.     Explaining Fixed Function Lighting and Material properties
 1.     Picking and Collision
 1.     Integrating with jinngine
