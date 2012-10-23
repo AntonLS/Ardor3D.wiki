@@ -1,5 +1,5 @@
 ## Current Issues on Android:
-Issues are documented best at our [community forums](http://ardor3d.com/forums).
+Issues are usually documented in our [community forums](http://ardor3d.com/forums) our in the [issues page at github](https://github.com/Renanse/Ardor3D/issues).
 
 ## Android game design links:
 
