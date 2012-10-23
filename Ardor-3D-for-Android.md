@@ -1,6 +1,3 @@
-  
-  
-
 ## Current Issues on Android:
 Issues are documented best at our [community forums](http://ardor3d.com/forums).
 
