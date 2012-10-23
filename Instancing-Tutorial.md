@@ -9,53 +9,58 @@ Instancing is useful were you want to render one mesh multiple (a lot!) of times
 
 If you are currently rendering the same mesh a lot of times, you are probably using:
 
-    for(int i = 0; i < 100; i++)
-    {
-        Node newMesh = baseMesh.getCopy(true);
-        root.attachChild(newMesh);
-    }
-
+````
+for(int i = 0; i < 100; i++)
+{
+    Node newMesh = baseMesh.getCopy(true);
+    root.attachChild(newMesh);
+}
+````
 This will share memory between meshes but still leads to separate draw calls for each mesh. Instead, we now do:
 
-    for(int i = 0; i < 100; i++)
-    {
-        Node newMesh = baseMesh.makeInstanced());
-        root.attachChild(newMesh);
-    }
-
+````
+for(int i = 0; i < 100; i++)
+{
+    Node newMesh = baseMesh.makeInstanced());
+    root.attachChild(newMesh);
+}
+````
 Now all visible instances of the same type will be drawn in one(or at least only a few) draw calls. But before we can see any result, we need to modify our shader. Previously, the new vertex position in the vertexshader was calculated along the lines of this:
 
-    ...
-    void main(void)
-    {	
-        gl_Position = ModelViewProjMatrix * gl_Vertex;
-    ...
+````
+...
+void main(void)
+{	
+   gl_Position = ModelViewProjMatrix * gl_Vertex;
+...
+````
 
 With instancing, we no longer apply the mesh/vertex transform in code, we apply them in the shader. The tranforms are passed to the shader by uniform values:
 
-    #extension GL_ARB_draw_instanced: enable
-    ...
-    uniform int nrOfInstances = -1;
-    uniform vec4[30] transforms; //See maxBatchSize below, increase this number together with the batch size (or use a define)
+````
+#extension GL_ARB_draw_instanced: enable
+...
+uniform int nrOfInstances = -1;
+uniform vec4[30] transforms; //See maxBatchSize below, increase this number together with the batch size (or use a define)
  
-    void main(void)
-    {	
- 
-        if(nrOfInstances > 0)
-	{
-	       // load our current transfrom matrix from uniform array
-		mat4 transform =   mat4(transforms[gl_InstanceID * 4],
+void main(void)
+{	
+   if(nrOfInstances > 0)
+   {
+      // load our current transfrom matrix from uniform array
+      mat4 transform =   mat4(transforms[gl_InstanceID * 4],
 	                                transforms[gl_InstanceID * 4 + 1],
 	                                transforms[gl_InstanceID * 4 + 2],
 	                                transforms[gl_InstanceID * 4 + 3]);
  
-		gl_Position = ModelViewProjMatrix * transform * gl_Vertex;
-	}
-	else
-	{ 
-	    gl_Position = ModelViewProjMatrix * gl_Vertex;
-        }
-    ...
+      gl_Position = ModelViewProjMatrix * transform * gl_Vertex;
+   }
+   else
+   { 
+      gl_Position = ModelViewProjMatrix * gl_Vertex;
+   }
+...
+````
 
 The **gl_InstanceID** is provided by Opengl and gives us an index for the current instance. With this, we can load the correct transform from our uniform array and apply it to our vertex position. The `if(nrOfInstances>0)` check is done to make sure our shader will also work when instancing is disabled or we fall back to normal rendering.
 
