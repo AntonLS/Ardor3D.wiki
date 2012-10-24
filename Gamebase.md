@@ -1,4 +1,4 @@
-```` Java
+```java
 import com.ardor3d.bounding.BoundingBox;
 import com.ardor3d.framework.*;
 import com.ardor3d.framework.lwjgl.*;
@@ -198,4 +198,4 @@ public class Base implements Runnable, Updater, Scene {
 	}
  
 }
-````
+```
