@@ -1,4 +1,4 @@
-````java
+```java
     /**
      * Copyright (c) 2008-2010 Ardor Labs, Inc.
      *
@@ -332,4 +332,4 @@
             return _mouseTrigger;
         }
     }
-````
+```
