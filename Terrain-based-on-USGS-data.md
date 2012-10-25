@@ -13,4 +13,4 @@ This is the HDR file I got:
 
 
 
-[1]: [http://www.gandraxa.com/digital_elevation_models.aspx] 
+[1]: [http://www.gandraxa.com/digital_elevation_models.aspx] "http://www.gandraxa.com/digital_elevation_models.aspx"
