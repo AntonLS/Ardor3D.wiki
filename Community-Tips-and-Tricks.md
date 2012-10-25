@@ -2,7 +2,6 @@
 1. [ThirdPersonControl](Third-Person-Control) - A modified FirstPersonControl to allow setting the camera behind the protagonist.
 1. Renanse's Particle Editor - An editor for the Ardor3D particle system.
 1. Terrain based on Digital Elevation Model - A terrain implementation that uses USGS data.
-
 1. Statistics - How to gather scene statistics such as triangle count, framerate, etc.
 1. Terrain - The new Terrain
 
