@@ -1,4 +1,4 @@
-![Application screenshot](http://www.http://ricardoduarte.co.uk/ardor3d-pictures/renparticleeditor.png)
+![Application screenshot](http://ricardoduarte.co.uk/ardor3d-pictures/renparticleeditor.png)
 
 
 ## Summary
