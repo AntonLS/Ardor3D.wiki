@@ -33,13 +33,13 @@ NODATA         32767
 
 If you keep the world scale of the DEM data you will end up with a resolution around 30m (one second) or more. If you will never put the camera near the terrain this may be sufficient but if you need a walkable terrain it should be around one meter.
 
-For a fine grained heightmap of one meter a resolution of 30 meters can be considered the LOD level 5 data as a 32:1 reduction. Higher LOD levels can be computed as in the Ardor3D terrain examples which just skip values i.e. for one level higher we just take every second height point of the previous level. The lower levels have to be interpolated. I used a simple linear interpolation to start with.
+For a fine grained **heightmap** of one meter a resolution of 30 meters can be considered the LOD level 5 data as a 32:1 reduction. Higher LOD levels can be computed as in the Ardor3D terrain examples which just skip values i.e. for one level higher we just take every second height point of the previous level. The lower levels have to be interpolated. I used a simple linear interpolation to start with.
 
 A DEM data source can get quite big and it would be a waste of memory to keep it in RAM. I decided to use a mapped buffer which takes advantage of the underlying O/S memory mapping.
 
 ## Implementation
 
-I implemented a **HeightmapPyramid** as I don't intend to keep several heightmaps in memory. The logical layers (LOD levels) are served by this map pyramid.
+I implemented a **HeightmapPyramid** as I don't intend to keep several **heightmaps** in memory. The logical layers (LOD levels) are served by this map pyramid.
 
 The functions **getHeight()** and **getSize()** tell from which layer the data is requested in the first argument and we can use that for our calculations.
 
@@ -155,9 +155,9 @@ Now let's take care of two methods of the **HeightmapPyramid** interface.
 			return size * (1 << (suggestedLevel - level));
 	}
 ````
- It doesn't hurt to keep the heightmap count high as the calculation is cheap. It could be dependent on the native level or just a fixed value. The size of the heightmap is calulated using the requested level.  
+ It doesn't hurt to keep the **heightmap** count high as the calculation is cheap. It could be dependent on the native level or just a fixed value. The size of the **heightmap** is calculated using the requested level.  
 
-Next we need a function to get a height value from the mapped memory. The byte order is already set so that is easy as well. We just have to keep in mind that the value from the BIL is in meters above the sea level while we want to get float values betwen 0 and 1 or if we really want that we could allow -1 to 1. 
+Next we need a function to get a height value from the mapped memory. The byte order is already set so that is easy as well. We just have to keep in mind that the value from the BIL is in meters above the sea level while we want to get float values between 0 and 1 or if we really want that we could allow -1 to 1. 
 
 
 ````
@@ -201,7 +201,7 @@ public static enum Interpolation {
 	private Interpolation interpolation;
 ````
 
-The Interpolation.None will give stairs so you won't need it. The Noise is very simple and could probably be replaced with a more sophisticated function that uses turbulence. The Linear just does what it says: it interpolates linearly. 
+The **Interpolation.None** will give stairs so you won't need it. The Noise is very simple and could probably be replaced with a more sophisticated function that uses turbulence. The Linear just does what it says: it interpolates linearly. 
 
 ````
 protected double getInterpolatedHeight(final float x, final float z) {
@@ -227,11 +227,11 @@ protected double getInterpolatedHeight(final float x, final float z) {
 	}
 ````
 
-That's all for the heightmap pyramid. You can get the full source from SVN at: <http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/DEMHeightmapPyramid.java>
+That's all for the **heightmap** pyramid. You can get the full source from SVN at: <http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/DEMHeightmapPyramid.java>
 
 ## Usage of the heightmap
 
-Now let's build a clipmap terrain that uses the heightmap pyramid. For the time being I use a copy of the procedural texture streamer. That uses a function so let's just wrap the getter in a Function3D: 
+Now let's build a **clipmap** terrain that uses the **heightmap** pyramid. For the time being I use a copy of the procedural texture streamer. That uses a function so let's just wrap the getter in a **Function3D**: 
 
 ````
 public class DEMTerrain {
@@ -269,7 +269,7 @@ public class DEMTerrain {
 
 **Note:** This should be replaced by some better implementation.
 
-Finally we can build a TexturedGeometryClipmapTerrain: 
+Finally we can build a **TexturedGeometryClipmapTerrain**: 
 
 ````
 	geometryClipmapTerrain = new TexturedGeometryClipmapTerrain(textureClipmap, camera, heightmapPyramid, clipSideSize,
