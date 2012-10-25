@@ -8,11 +8,14 @@ This simple utility allows you to create, experiment with, save, load and merge 
 ## Prerequisites
 
 To run this utility, you must first have [Java 6.0](http://www.java.com/en/download/manual_v6.jsp) or greater installed.
+
 ## Download & Install
 
 Get the binary here: [Version 1.0 (zip)](http://www.ardor3d.com/download/Ardor3DParticleEditor_1.0.zip)
 
 To install, unzip to desired location. Open the resulting folder. In this folder will be a .jar file and a native folder. Locate your OS folder under native and copy the contents of that folder to the same directory as the .jar. So, if I were running a Mac, for example, I would copy the three files in [folder]/native/macosx/ to [folder] resulting in something like this:
+
+![Finder particle editor file structure](http://ricardoduarte.co.uk/ardor3d-pictures/particle_folder.png)
 
 ## Running
 
