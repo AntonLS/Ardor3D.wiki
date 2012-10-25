@@ -33,15 +33,15 @@ NODATA         32767
 
 If you keep the world scale of the DEM data you will end up with a resolution around 30m (one second) or more. If you will never put the camera near the terrain this may be sufficient but if you need a walkable terrain it should be around one meter.
 
-For a fine grained heightmap of one meter a resolution of 30 meters can be considered the LOD level 5 data as a 32:1 reduction. Higher LOD levels can be computed as in the Ardor3D terrain examples whcih just skip values i.e. for one level higher we just take every second height point of the previous level. The lower levels have to be interpolated. I used a simple linear interpolation to start with.
+For a fine grained heightmap of one meter a resolution of 30 meters can be considered the LOD level 5 data as a 32:1 reduction. Higher LOD levels can be computed as in the Ardor3D terrain examples which just skip values i.e. for one level higher we just take every second height point of the previous level. The lower levels have to be interpolated. I used a simple linear interpolation to start with.
 
 A DEM data source can get quite big and it would be a waste of memory to keep it in RAM. I decided to use a mapped buffer which takes advantage of the underlying O/S memory mapping.
 
 ## Implementation
 
-I implemented a HeightmapPyramid as I don't intend to keep several heightmaps in memory. The logical layers (LOD levels) are served by this map pyramid.
+I implemented a **HeightmapPyramid** as I don't intend to keep several heightmaps in memory. The logical layers (LOD levels) are served by this map pyramid.
 
-The functions getHeight() and getSize() tell from which layer the data is requested in the first argument and we can use that for our calculations.
+The functions **getHeight()** and **getSize()** tell from which layer the data is requested in the first argument and we can use that for our calculations.
 
 Loading a BIL file is very simple. It consists of signed short values for the height in one band i.e. all values from left to right (west to east) of the first row followed by the values of the following rows from top to down (north to south). The HDR file specifies what the byte order is.
 
@@ -139,7 +139,7 @@ private int nearestLevel(double res) {
 	}
 ````
 
-Now let's take care of two methods of the HeightmapPyramid interface. 
+Now let's take care of two methods of the **HeightmapPyramid** interface. 
 
 ````
 @Override
