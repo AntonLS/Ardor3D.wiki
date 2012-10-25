@@ -1,3 +1,5 @@
+![ ](http://ricardoduarte.co.uk/ardor3d-pictures/renparticleeditor.png)
+
 ## Summary
 
 For a game you can use artificial terrain or - as I did - use a real terrain to save the work of designing your heightmap. You can use that for other application than games though we'll consider some aspects of a walkable terrain.
