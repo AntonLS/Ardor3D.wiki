@@ -8,8 +8,8 @@ _More info and images coming_
 
 Original papers on the clipmap techniques (with feature lists):
 
-    [Geometry Clipmaps](http://research.microsoft.com/en-us/um/people/hoppe/geomclipmap.pdf)
-    [Texture Clipmaps](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3067&rep=rep1&type=pdf)
+* [Geometry Clipmaps](http://research.microsoft.com/en-us/um/people/hoppe/geomclipmap.pdf)
+* [Texture Clipmaps](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3067&rep=rep1&type=pdf)
 
 ## Main features:
 
