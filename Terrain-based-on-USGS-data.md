@@ -4,7 +4,7 @@ For a game you can use artificial terrain or - as I did - use a real terrain to 
 
 ## Get the data
 
-There is a tutorial that shows how to fetch elevation data from the USGS at [http://www.gandraxa.com/digital_elevation_models.aspx](http://www.gandraxa.com/digital_elevation_models.aspx). Look for an area that suits your needs and download the data in signed short (BIL) format. I took roughly one to one and a half degree which resulted in a 7.2MB compressed download. The BIL file is 37MB and the data is organized in 5400 columns and 3601 rows. Even outside of the US I got a one-second resolution (may be interpolated).
+There is a tutorial that shows how to fetch elevation data from the USGS at <http://www.gandraxa.com/digital_elevation_models.aspx>. Look for an area that suits your needs and download the data in signed short (BIL) format. I took roughly one to one and a half degree which resulted in a 7.2MB compressed download. The BIL file is 37MB and the data is organized in 5400 columns and 3601 rows. Even outside of the US I got a one-second resolution (may be interpolated).
 
 The download pack consists of several files but what we really need is just the BIL and the HDR file. The BIL consists the height data in signed short and the HDR tells you some details about the data you fetched.
 
@@ -225,7 +225,7 @@ protected double getInterpolatedHeight(final float x, final float z) {
 	}
 ````
 
-That's all for the heightmap pyramid. You can get the full source from SVN at: [http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/DEMHeightmapPyramid.java](http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/DEMHeightmapPyramid.java)
+That's all for the heightmap pyramid. You can get the full source from SVN at: <http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/DEMHeightmapPyramid.java>
 
 ## Usage of the heightmap
 
@@ -263,7 +263,7 @@ public class DEMTerrain {
 		final TextureClipmap textureClipmap = new TextureClipmap(streamer2, textureSliceSize, validLevels, 64f);
 ````
 
- The above mentioned texture streamer looks very familiar if you check the Ardor3D examples. You can find it at [http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/HeightBasedTextureStreamer.java](http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/HeightBasedTextureStreamer.java)
+ The above mentioned texture streamer looks very familiar if you check the Ardor3D examples. You can find it at <http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/HeightBasedTextureStreamer.java>
 
 **Note:** This should be replaced by some better implementation.
 
@@ -275,4 +275,4 @@ Finally we can build a TexturedGeometryClipmapTerrain:
 	geometryClipmapTerrain.setHeightRange(-1f, 1f);
 ````
 
-The complete class that builds the terrain is at [http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/DEMTerrain.java](http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/DEMTerrain.java). 
+The complete class that builds the terrain is at <http://code.google.com/p/worldofmystery/source/browse/trunk/worldofmystery/src/de/wom/a3dclient/terrain/DEMTerrain.java>. 
