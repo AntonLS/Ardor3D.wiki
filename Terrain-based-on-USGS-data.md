@@ -1,4 +1,4 @@
-![ ](http://ricardoduarte.co.uk/ardor3d-pictures/renparticleeditor.png)
+![ ](http://ricardoduarte.co.uk/ardor3d-pictures/screen1.png)
 
 ## Summary
 
