@@ -10,7 +10,7 @@ The below instructions are for the Eclipse IDE, however it is possible to use ot
 1. We've checked in an Eclipse “project sets” file to make the rest as easy as possible, so the next step is getting that file. In Eclipse's menu, choose **File→New→Other…** Then under the **SVN** node, choose **“Checkout Projects from SVN”**.
 1. In the dialog that appears, click **“Create a new repository location”** then click **Next**.
 1. Enter the URL: “<https://github.com/Renanse/Ardor3D.git>” then click **Next**.
-1. Select **"Find projects in the children of the selected resource"**.
+1. Select **"Find projects in the children of the selected resource"** and click **Finish**.
 
 
 ### Notes on Win64
