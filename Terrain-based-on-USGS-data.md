@@ -1,4 +1,4 @@
-![ ](http://ricardoduarte.co.uk/ardor3d-pictures/screen1.png)
+![ ](http://ardor3d.com/img/wiki/screen1.png)
 
 ## Summary
 
