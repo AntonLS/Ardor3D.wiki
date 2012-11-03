@@ -1,4 +1,4 @@
-![Application screenshot](http://ricardoduarte.co.uk/ardor3d-pictures/renparticleeditor.png)
+![Application screenshot]( http://ardor3d.com/img/wiki/renparticleeditor.png)
 
 
 ## Summary
@@ -15,7 +15,7 @@ Get the binary here: [Version 1.0 (zip)](http://www.ardor3d.com/download/Ardor3D
 
 To install, unzip to desired location. Open the resulting folder. In this folder will be a .jar file and a native folder. Locate your OS folder under native and copy the contents of that folder to the same directory as the .jar. So, if I were running a Mac, for example, I would copy the three files in [folder]/native/macosx/ to [folder] resulting in something like this:
 
-![Finder particle editor file structure](http://ricardoduarte.co.uk/ardor3d-pictures/particle_folder.png)
+![Finder particle editor file structure]( http://ardor3d.com/img/wiki/particle_folder.png)
 
 ## Running
 
