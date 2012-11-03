@@ -12,6 +12,8 @@ The below instructions are for the Eclipse IDE, however it is possible to use ot
 1. Enter the URL: “<https://github.com/Renanse/Ardor3D.git>” then click **Next**.
 1. Select **"Find projects in the children of the selected resource"** and click **Finish**.
 
+![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/new_repository_small.JPG)
+
 
 ### Notes on Win64
 
