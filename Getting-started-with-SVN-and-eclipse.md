@@ -10,9 +10,8 @@ The below instructions are for the Eclipse IDE, however it is possible to use ot
 1. We've checked in an Eclipse “project sets” file to make the rest as easy as possible, so the next step is getting that file. In Eclipse's menu, choose **File→New→Other…** Then under the **SVN** node, choose **“Checkout Projects from SVN”**.
 1. In the dialog that appears, click **“Create a new repository location”** then click **Next**.
 1. Enter the URL: “<https://github.com/Renanse/Ardor3D.git>” then click **Next**.
-1. Click on the **“project_sets”** node in the tree (**under /trunk**) and click **Finish**.
-1. An eclipse project named **“project_sets”** will now be in your workspace. Switch to Java perspective **(Window→Open Perspective→Java or Other… then Java)** In that project will be two files: **ardor3d_subclipse.psf** and **ardor3d_subversive.psf**.
-1. Right click on the **psf** for the svn plugin you installed in step 3 and choose **“Import Project Set…”**. When this finishes, if you are on a 32-bit Windows system then you'll be done! Under the newly created ardor3d-examples project are some samples you can run to test things out. If you are not using a 32-bit version of Windows or any version of Windows at all, that's fine; read on.
+1. Select **"Find projects in the children of the selected resource"**.
+
 
 ### Notes on Win64
 
