@@ -16,12 +16,12 @@ Maven Build)
 * [Getting Started with GIT + NetBeans](Getting Started with SVN + NetBeans) - the absolute latest source code, using the NetBeans IDE and raw SVN.
 
 #### Maven
-* <Getting Started with Maven + Eclipse> - the absolute latest source code, using the Eclipse IDE and Maven.
-* <Getting Started with Maven + NetBeans> - the absolute latest source code, using the NetBeans IDE and Maven.
+* [Getting Started with Maven + Eclipse](Getting Started with Maven + Eclipse) - the absolute latest source code, using the Eclipse IDE and Maven.
+* [Getting Started with Maven + NetBeans](Getting Started with Maven + NetBeans) - the absolute latest source code, using the NetBeans IDE and Maven.
 
 #### GIT
-* <Getting Started with GIT + Eclipse> - the absolute latest source code, using the Eclipse IDE and GIT.
-* <Getting Started with GIT + NetBeans> - the absolute latest source code, using the NetBeans IDE and GIT.
+* [Getting Started with GIT + Eclipse](Getting Started with GIT + Eclipse) - the absolute latest source code, using the Eclipse IDE and GIT.
+* [Getting Started with GIT + NetBeans](Getting Started with GIT + NetBeans) - the absolute latest source code, using the NetBeans IDE and GIT.
 
 
 
