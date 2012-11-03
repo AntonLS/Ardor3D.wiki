@@ -22,7 +22,7 @@ If your system was built in the last couple of years, then you're probably using
 
    1. Change the jogl.jar native path. Do this by right-clicking on **ardor3d-jogl** and selecting **“properties”**. Open **Java Build Path→Libraries** and find **jogl.jar**. Expand it and find **Native library location**. Double-click that and change it to: ardor3d-jogl/lib/jogl/native/windows_amd64. The image to the right shows this process. Now you're good to go with Ardor 3D!
 
-(Test to see if JOGL works by following the steps <Your First Steps> - A few “Hello World” Ardor3D examples. If you can't run the examples in JOGL then this is an indication that you may have installed the 32-bit version of Java, in which case just revert the path back to _ardor3d-jogl/lib/jogl/native/windows_i586_.
+(Test to see if JOGL works by following the steps [Your First Steps](Your First Steps) - A few “Hello World” Ardor3D examples. If you can't run the examples in JOGL then this is an indication that you may have installed the 32-bit version of Java, in which case just revert the path back to _ardor3d-jogl/lib/jogl/native/windows_i586_.
 
 ### Notes on Macintosh
 
