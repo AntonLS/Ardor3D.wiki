@@ -25,6 +25,8 @@ If your system was built in the last couple of years, then you're probably using
 
 (Test to see if JOGL works by following the steps [Your First Steps](Your First Steps) - A few “Hello World” Ardor3D examples. If you can't run the examples in JOGL then this is an indication that you may have installed the 32-bit version of Java, in which case just revert the path back to _ardor3d-jogl/lib/jogl/native/windows_i586_.
 
+![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/jogl_edit.png)
+
 ### Notes on Macintosh
 
 
