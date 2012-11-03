@@ -38,7 +38,7 @@ The terrain API consists of the core implementation and a set of interfaces for 
 * **TerrainSource:** Delivers terrain configuration for geometry clipmap setup. Acts as the source of data for the terrain tile cache. Reports on valid or invalid tiles to be marked for update.
 * **TextureSource:** Delivers texture configuration for texture clipmap setup. Acts as the source of data for the texture tile cache. Reports on valid or invalid tiles to be marked for update.
 
-![ ](http://ricardoduarte.co.uk/ardor3d-pictures/architecture.png)
+![ ]( http://ardor3d.com/img/wiki/architecture.png)
 
 ### Usage
 
