@@ -12,8 +12,8 @@ Maven Build)
 ## Bleeding Edge Source
 
 ### SVN
-* [Getting Started with GIT + Eclipse](Getting Started with SVN + Eclipse)- the absolute latest source code, using the Eclipse IDE and raw SVN.
-* [Getting Started with GIT + NetBeans](Getting Started with SVN + NetBeans) - the absolute latest source code, using the NetBeans IDE and raw SVN.
+* [Getting Started with SVN + Eclipse](Getting Started with SVN + Eclipse)- the absolute latest source code, using the Eclipse IDE and raw SVN.
+* [Getting Started with SVN + NetBeans](Getting Started with SVN + NetBeans) - the absolute latest source code, using the NetBeans IDE and raw SVN.
 
 #### Maven
 * [Getting Started with Maven + Eclipse](Getting Started with Maven + Eclipse) - the absolute latest source code, using the Eclipse IDE and Maven.
