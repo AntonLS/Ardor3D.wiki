@@ -27,5 +27,5 @@ Maven Build)
 
 ### Android
 
-* [Android info - currently using GIT + Eclipse](Android info - currently using GIT + Eclipse)
+* [Android info - currently using GIT + Eclipse](Android info currently using GIT + Eclipse)
 
