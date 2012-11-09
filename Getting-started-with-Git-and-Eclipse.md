@@ -2,20 +2,20 @@ We strongly recommend using this method as main method to get the most recent so
 
 
 ##The Steps
-![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/egit_install.png)  
+![Egit install](http://ricardoduarte.co.uk/ardor3d-pictures/egit_install.png)  
 
 1. You will need to have JDK version 6.0 or better installed. You can get this here.
 1. If you do not have Eclipse yet, head over to <http://www.eclipse.org> and get the latest stable version of the “Eclipse IDE for Java Developers” or "Eclipse classic". It's a very simple install, just unzip it and move the resulting “eclipse” folder to your applications directory or similar. You're done.
 1. Eclipse doesn't come with git client installed by default. To install a git client we recommend egit which is available to install in eclipse, in the **Install** window:
-    * In the dropbox **Work with** select **"All Available Sites"**.
-    * Search for Egit and install **Eclipse Egit**.
+    1. In the dropbox **Work with** select **"All Available Sites"**.
+    1. Search for Egit and install **Eclipse Egit**.
 1. Once completed, go to;
     1. **File->import->Git->Projects from Git**.  
     1. Select URI input the <https://github.com/Renanse/Ardor3D.git> into the URI textfield, and Press 
 Next->Next, be sure to select the destination folder for Ardor3D and select Next.  
     1. Make sure that the radio button **Import existing projects** is selected and press Next.
     1. Press Finish and you are Done.  
-![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/git_URI_import.png)  
+![EGIT URI Import](http://ricardoduarte.co.uk/ardor3d-pictures/git_URI_import.png)  
 ### Notes on Win64
 
 If your system was built in the last couple of years, then you're probably using a 64-bit system and OS. If that's the case then follow these additional steps on top of the previous section:
