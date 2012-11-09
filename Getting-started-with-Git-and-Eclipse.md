@@ -2,7 +2,7 @@ We strongly recommend using this method as main method to get the most recent so
 
 
 ##The Steps
-![Egit install](http://ricardoduarte.co.uk/ardor3d-pictures/egit_install.png)  
+![Egit install](http://ricardoduarte.co.uk/ardor3d-pictures/git_install.png)  
 
 1. You will need to have JDK version 6.0 or better installed. You can get this here.
 1. If you do not have Eclipse yet, head over to <http://www.eclipse.org> and get the latest stable version of the “Eclipse IDE for Java Developers” or "Eclipse classic". It's a very simple install, just unzip it and move the resulting “eclipse” folder to your applications directory or similar. You're done.
