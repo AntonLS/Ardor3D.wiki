@@ -4,7 +4,7 @@ The below instructions are for the Eclipse IDE, however it is possible to use ot
 
 ## The Steps
 
-1. You will need to have JDK version 6.0 or better installed. You can get this here.
+1. You will need to have JDK version 6.0 or better installed. You can get this [here](http://java.sun.com/javase/downloads/widget/jdk6.jsp).
 1. If you do not have Eclipse yet, head over to <http://www.eclipse.org> and get the latest stable version of the **“Eclipse IDE for Java Developers”**. It's a very simple install, just unzip it and move the resulting “eclipse” folder to your applications directory or similar. You're done.
 1. Eclipse does not come with a svn client by default, so you'll need to install one. We suggest **Subclipse**. You can read all about it and get instructions on installation over at <http://subclipse.tigris.org>. Make sure you have version **1.4.1** or better. You may instead use a recent version of subversive available at <http://polarion.com>.
 1. We've checked in an Eclipse “project sets” file to make the rest as easy as possible, so the next step is getting that file. In Eclipse's menu, choose **File→New→Other…** Then under the **SVN** node, choose **“Checkout Projects from SVN”**.
