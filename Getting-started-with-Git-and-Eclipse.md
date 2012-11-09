@@ -10,13 +10,11 @@ We strongly recommend using this method as main method to get the most recent so
 ![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/egit_install.png)  
 1. Once completed, go to;
     1. **File->import->Git->Projects from Git**.  
-![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/git_import.png)  
     1. Select URI input the <https://github.com/Renanse/Ardor3D.git> into the URI textfield, and Press 
 Next->Next, be sure to select the destination folder for Ardor3D and select Next.  
-![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/git_URI_import.png)  
     1. Make sure that the radio button **Import existing projects** is selected and press Next.
-    1. Press Finish and you are Done.
-
+    1. Press Finish and you are Done.  
+![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/git_URI_import.png)  
 ### Notes on Win64
 
 If your system was built in the last couple of years, then you're probably using a 64-bit system and OS. If that's the case then follow these additional steps on top of the previous section:
