@@ -16,7 +16,9 @@ Maven Build)
 * [Getting Started with SVN + NetBeans](Getting Started with SVN and NetBeans) - the absolute latest source code, using the NetBeans IDE and raw SVN.
 
 #### Maven
+<!--
 * [Getting Started with Maven + Eclipse](Getting Started with Maven and Eclipse) - the absolute latest source code, using the Eclipse IDE and Maven.
+-->
 * [Getting Started with Maven + NetBeans](Getting Started with Maven and NetBeans) - the absolute latest source code, using the NetBeans IDE and Maven.
 
 #### GIT
