@@ -15,7 +15,7 @@ We strongly recommend using this method as main method to get the most recent so
 Next->Next, be sure to select the destination folder for Ardor3D and select Next.  
     1. Make sure that the radio button **Import existing projects** is selected and press Next.
     1. Press Finish and you are Done.  
-![EGIT URI Import](http://ricardoduarte.co.uk/ardor3d-pictures/git_URI_import.png)  
+![EGIT URI Import](http://ardor3d.com/img/wiki/git_URI_import.png)  
 ### Notes on Win64
 
 If your system was built in the last couple of years, then you're probably using a 64-bit system and OS. If that's the case then follow these additional steps on top of the previous section:
@@ -24,7 +24,7 @@ If your system was built in the last couple of years, then you're probably using
 
 (Test to see if JOGL works by following the steps [Your First Steps](Your First Steps) - A few “Hello World” Ardor3D examples. If you can't run the examples in JOGL then this is an indication that you may have installed the 32-bit version of Java, in which case just revert the path back to _ardor3d-jogl/lib/jogl/native/windows_i586_.
 
-![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/jogl_edit.png)
+![New Repository](http://ardor3d.com/img/wiki/jogl_edit.png)
 
 ### Notes on Macintosh
 
