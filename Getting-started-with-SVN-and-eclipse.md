@@ -9,7 +9,7 @@ The below instructions are for the Eclipse IDE, however it is possible to use ot
 1. Eclipse does not come with a svn client by default, so you'll need to install one. We suggest **Subclipse**. You can read all about it and get instructions on installation over at <http://subclipse.tigris.org>. Make sure you have version **1.4.1** or better. You may instead use a recent version of subversive available at <http://polarion.com>.
 1. We've checked in an Eclipse “project sets” file to make the rest as easy as possible, so the next step is getting that file. In Eclipse's menu, choose **File→New→Other…** Then under the **SVN** node, choose **“Checkout Projects from SVN”**.
 1. In the dialog that appears, click **“Create a new repository location”** then click **Next**.
-1. Enter the URL: “<https://github.com/Renanse/Ardor3D.git>” then click **Next**.
+1. Enter the URL: “<https://github.com/Renanse/Ardor3D>” then click **Next**.
 1. Select **"Find projects in the children of the selected resource"** and click **Finish**.
 
 ![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/new_repository_small.JPG)
