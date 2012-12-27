@@ -1,6 +1,6 @@
 Running some examples
 
-This article assumes you have read and **completed the steps** in [Getting Started with GIT + Eclipse](Getting Started with Eclipse and GIT).  
+This article assumes you have read and **completed the steps** in [Getting Started with GIT + Eclipse](Getting Started with GIT and Eclipse).  
 (If you use NetBeans you should still be able to follow. )
 
 So you have successfully checked out the absolute latest source code, using the Eclipse IDE and raw GIT?  
@@ -162,6 +162,5 @@ just above
 `_box.setRotation(rotate);`
 
 **Congratulations, you have written your first Ardor3D program!**
-
 
 
