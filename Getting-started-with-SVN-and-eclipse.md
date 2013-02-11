@@ -1,41 +1,34 @@
-Using SVN is for you if you like having access to the most recent source code to tinker, help with feature implementation or educate yourself. If you'd rather not bother with SVN, or bleeding edge code, check out the slightly more stable (and less hassle) nightly builds or the much more stable, but older, release builds.  
-
-The below instructions are for the Eclipse IDE, however it is possible to use other IDEs such as NetBeans or IntelliJ if they suit you better. 
-
-## The Steps
-
-1. You will need to have JDK version 6.0 or better installed. You can get this [here](http://java.sun.com/javase/downloads/widget/jdk6.jsp).
-1. If you do not have Eclipse yet, head over to <http://www.eclipse.org> and get the latest stable version of the **“Eclipse IDE for Java Developers”**. It's a very simple install, just unzip it and move the resulting “eclipse” folder to your applications directory or similar. You're done.
-1. Eclipse does not come with a svn client by default, so you'll need to install one. We suggest **Subclipse**. You can read all about it and get instructions on installation over at <http://subclipse.tigris.org>. Make sure you have version **1.4.1** or better. You may instead use a recent version of subversive available at <http://polarion.com>.
-1. We've checked in an Eclipse “project sets” file to make the rest as easy as possible, so the next step is getting that file. In Eclipse's menu, choose **File→New→Other…** Then under the **SVN** node, choose **“Checkout Projects from SVN”**.
-1. In the dialog that appears, click **“Create a new repository location”** then click **Next**.
-1. Enter the URL: “<https://github.com/Renanse/Ardor3D>” then click **Next**.
-1. Select **"Find projects in the children of the selected resource"** and click **Finish**.
-
-![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/new_repository_small.JPG)
+We strongly recommend using this method as main method to get the most recent source code. In this page we will provide all the instructions necessary to clone Ardor3d on eclipse.
 
 
-### Notes on Win64
+##The Steps
+
+### Prerequisites
+
+1. You will need to have JDK version 6.0 or higher installed. You can get this [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+	- After installing it, make sure that the **JAVA_HOME** environment variable is set to the JDK installation folder. Maven uses the JDK set in this variable.
+1. If you already have a running Eclipse, check that [m2e](http://eclipse.org/m2e/) is installed.
+1. If you do not have Eclipse yet, head over to <http://www.eclipse.org> and get the latest stable version of the “Eclipse IDE for Java Developers”. It already comes with m2e. It's a very simple install, just unzip it and move the resulting “eclipse” folder to your applications directory or similar. That's it.
+1. To make running examples easier without fiddling with VM launch arguments for the native opengl libraries, install the [mavennatives eclipse plugin](http://code.google.com/p/mavennatives/) from its update site: <http://mavennatives.googlecode.com/svn/eclipse-update/>
+
+### Checking out Ardor3D
+
+1. Go to **File->import->Maven->Check out Maven Projects from SCM**, press next.
+1. Select svn from the dropdown
+	- If you can't select anything from the dropdown, you have to install the SVN-Maven connector first. Click on the link "m2e Marketplace" in the bottom right and install "m2e-subversive" from the list. After a restart, choose "SVN Kit" when you are asked to install a Subversive connector.
+1. Copy <https://github.com/Renanse/Ardor3D/trunk> into the URI textfield, press finish, grab a coffee. 
+1. Let Eclipse install supporting Maven plugins if it asks (in case it's a fresh Eclipse or they haven't been installed yet).
 
 
 
-If your system was built in the last couple of years, then you're probably using a 64-bit system and OS. If that's the case then follow these additional steps on top of the previous section:
-
-   1. Change the jogl.jar native path. Do this by right-clicking on **ardor3d-jogl** and selecting **“properties”**. Open **Java Build Path→Libraries** and find **jogl.jar**. Expand it and find **Native library location**. Double-click that and change it to: ardor3d-jogl/lib/jogl/native/windows_amd64. The image to the right shows this process. Now you're good to go with Ardor 3D!
-
-(Test to see if JOGL works by following the steps [Your First Steps](Your First Steps) - A few “Hello World” Ardor3D examples. If you can't run the examples in JOGL then this is an indication that you may have installed the 32-bit version of Java, in which case just revert the path back to _ardor3d-jogl/lib/jogl/native/windows_i586_.
-
-![New Repository](http://ricardoduarte.co.uk/ardor3d-pictures/jogl_edit.png)
 
 ### Notes on Macintosh
 
+To run the SWT examples, you have to add -XstartOnFirstThread to the run config.
+
+TODO someone needs to check this on a mac with the new project reorganization
 
 
-To get it running on a Mac, you have three additional things to setup:
-
-1. Change the lwjgl.jar native path. Do this by right-clicking on **ardor3d-lwjgl** and selecting **“properties”**. Open **Java Build Path→Libraries** and find **lwjgl.jar**. Expand it and find **Native library location** . Double-click that and change it to: _ardor3d-lwjgl/lib/lwjgl/native/macosx_.
- 2. Change the jogl.jar native path. Do this by pulling up the project properties for **ardor3d-jogl** the same way you did for the last step except with ardor3d-jogl. Then open **Java Build Path→Libraries** and find **jogl.jar**. Expand it and find **Native library location**. Double-click that and change it to: ardor3d-jogl/lib/jogl/native/macosx-universal.
-3. Change swt to use the mac cocoa version or carbon version. If you are using a 64-bit mac, use the cocoa version. Make this change by opening the **properties** for ardor3d-swt like you did in the last 2 steps. Open **Java Build Path→Libraries** and remove the **windows swt.jar**. Now, click **Add Jars…** and add _ardor3d-swt/lib/swt/macosx-cocoa/swt_cocoa.jar _(or the carbon version.) Next make sure to click on the **“Order and Export”** tab and check for the newly added **swt_cocoa.jar**.
 
 **Note:** the cocoa jar is named differently because eclipse auto-adds “start on first thread” to your runtime if you have an “swt.jar” file in your path. This causes the mac to go nuts when you are running from eclipse.
 
