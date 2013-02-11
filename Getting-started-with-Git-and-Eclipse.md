@@ -2,39 +2,55 @@ We strongly recommend using this method as main method to get the most recent so
 
 
 ##The Steps
-![Egit install](http://ricardoduarte.co.uk/ardor3d-pictures/git_install.png)  
 
-1. You will need to have JDK version 6.0 or better installed. You can get this here.
-1. If you do not have Eclipse yet, head over to <http://www.eclipse.org> and get the latest stable version of the “Eclipse IDE for Java Developers” or "Eclipse classic". It's a very simple install, just unzip it and move the resulting “eclipse” folder to your applications directory or similar. You're done.
-1. Eclipse doesn't come with git client installed by default. To install a git client we recommend egit which is available to install in eclipse, in the **Install** window:
-    1. In the dropbox **Work with** select **"All Available Sites"**.
-    1. Search for Egit and install **Eclipse Egit**.
-1. Once completed, go to;
-    1. **File->import->Git->Projects from Git**.  
-    1. Select URI input the <https://github.com/Renanse/Ardor3D.git> into the URI textfield, and Press 
-Next->Next, be sure to select the destination folder for Ardor3D and select Next.  
-    1. Make sure that the radio button **Import existing projects** is selected and press Next.
-    1. Press Finish and you are Done.  
-![EGIT URI Import](http://ardor3d.com/img/wiki/git_URI_import.png)  
-### Notes on Win64
+### Prerequisites
 
-If your system was built in the last couple of years, then you're probably using a 64-bit system and OS. If that's the case then follow these additional steps on top of the previous section:
+1. You will need to have JDK version 6.0 or higher installed. You can get this [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+	- After installing it, make sure that the **JAVA_HOME** environment variable is set to the JDK installation folder. Maven uses the JDK set in this variable.
+1. If you already have a running Eclipse, check that [m2e](http://eclipse.org/m2e/) and [EGit](http://www.eclipse.org/egit/) are installed.
+1. If you do not have Eclipse yet, head over to <http://www.eclipse.org> and get the latest stable version of the “Eclipse IDE for Java Developers”. It already comes with m2e and EGit. It's a very simple install, just unzip it and move the resulting “eclipse” folder to your applications directory or similar. That's it.
+1. To make running examples easier without fiddling with VM launch arguments for the native opengl libraries, install the [mavennatives eclipse plugin](http://code.google.com/p/mavennatives/) from its update site: <http://mavennatives.googlecode.com/svn/eclipse-update/>
+1. If you want to use git in the checked out Ardor3D projects, go to **Window -> Preferences -> Team -> Git -> Projects** and make a tick at "Auto share projects located in a git repository". This will simplify the process greatly and is recommended.
 
-   1. Change the jogl.jar native path. Do this by right-clicking on **ardor3d-jogl** and selecting **“properties”**. Open **Java Build Path→Libraries** and find **jogl.jar**. Expand it and find **Native library location**. Double-click that and change it to: ardor3d-jogl/lib/jogl/native/windows_amd64. The image to the right shows this process. Now you're good to go with Ardor 3D!
+### Checking out Ardor3D
 
-(Test to see if JOGL works by following the steps [Your First Steps](Your First Steps) - A few “Hello World” Ardor3D examples. If you can't run the examples in JOGL then this is an indication that you may have installed the 32-bit version of Java, in which case just revert the path back to _ardor3d-jogl/lib/jogl/native/windows_i586_.
+1. Go to **File->import->Maven->Check out Maven Projects from SCM**, press next.
+1. Select git from the dropdown
+	- If you can't select anything from the dropdown, you have to install the Git-Maven connector first. Click on the link "m2e Marketplace" in the bottom right and install "m2e-egit" from the list.
+1. Copy <https://github.com/Renanse/Ardor3D.git> into the URI textfield, press finish, grab a coffee. 
+1. Let Eclipse install supporting Maven plugins if it asks (in case it's a fresh Eclipse or they haven't been installed yet).
 
-![New Repository](http://ardor3d.com/img/wiki/jogl_edit.png)
+**Note**: If you want to contribute to Ardor3D and work on it in your own git fork in a special branch, then you can't use the simple "Check out Maven Projects from SCM" way described above. This is due to [a bug](https://github.com/sonatype/m2eclipse-egit/issues/2) that doesn't let you choose the initial branch (and switching branches is awkward in Eclipse for multi-module projects). An alternative (a bit more complicated) way is described below:
+
+#### Alternative way 
+
+**Part 1:**
+
+Either checkout your branch from command line like:
+
+`git clone https://github.com/username/Ardor3D.git -b mybranch /some/folder`
+
+or do the following:
+
+1. Go to File -> Import -> Git -> Projects from Git, press next
+2. Select URI, press next
+3. Copy "https://github.com/myusername/Ardor3D.git" to the URI field, press next, press next
+4. Select "yourbranch" as initial branch, press next, make some coffee
+5. Press cancel (we only needed to check it out on disk)
+
+**Part 2:**
+
+1. Go to **File -> Import -> Maven -> Existing Maven Projects**, press next
+2. Locate the folder where you checked out Ardor3D, press finish
+
 
 ### Notes on Macintosh
 
+To run the SWT examples, you have to add -XstartOnFirstThread to the run config.
+
+TODO someone needs to check this on a mac with the new project reorganization
 
 
-To get it running on a Mac, you have three additional things to setup:
-
-1. Change the lwjgl.jar native path. Do this by right-clicking on **ardor3d-lwjgl** and selecting **“properties”**. Open **Java Build Path→Libraries** and find **lwjgl.jar**. Expand it and find **Native library location** . Double-click that and change it to: _ardor3d-lwjgl/lib/lwjgl/native/macosx_.
- 2. Change the jogl.jar native path. Do this by pulling up the project properties for **ardor3d-jogl** the same way you did for the last step except with ardor3d-jogl. Then open **Java Build Path→Libraries** and find **jogl.jar**. Expand it and find **Native library location**. Double-click that and change it to: ardor3d-jogl/lib/jogl/native/macosx-universal.
-3. Change swt to use the mac cocoa version or carbon version. If you are using a 64-bit mac, use the cocoa version. Make this change by opening the **properties** for ardor3d-swt like you did in the last 2 steps. Open **Java Build Path→Libraries** and remove the **windows swt.jar**. Now, click **Add Jars…** and add _ardor3d-swt/lib/swt/macosx-cocoa/swt_cocoa.jar _(or the carbon version.) Next make sure to click on the **“Order and Export”** tab and check for the newly added **swt_cocoa.jar**.
 
 **Note:** the cocoa jar is named differently because eclipse auto-adds “start on first thread” to your runtime if you have an “swt.jar” file in your path. This causes the mac to go nuts when you are running from eclipse.
 
