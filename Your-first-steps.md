@@ -20,6 +20,8 @@ You should see the following list of projects:
 * ardor3d-effects
 * **ardor3d-examples**
 * ardor3d-extras
+* ardor3d-math
+* ardor3d-savable
 * ardor3d-jogl
 * ardor3d-lwjgl
 * ardor3d-swt
@@ -130,7 +132,7 @@ But for now let's just create our own project and change a few instructions:
 1.     Select **Create new project in workspace**
 1.     Select **Use an execution environment** and there select **JavaSE-1.6**
 1.     Click **Next** to go to the page **Java Settings**
-1.     Click on the tab **Projects** and add **all** 11 Ardor3D projects as listet prior.
+1.     Click on the tab **Projects** and add **all** 13 Ardor3D projects as listet prior.
 1.     Click **Finish**
 
 You should now have a new project called **MyFirstArdor3DProject**.
