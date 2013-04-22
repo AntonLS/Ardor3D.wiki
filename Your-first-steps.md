@@ -129,10 +129,9 @@ But for now let's just create our own project and change a few instructions:
 1.     Select **Java Project**
 1.     You should see the Eclipse **New Java Project** wizard
 1.     Enter **MyFirstArdor3DProject** in the **Project name** field
-1.     Select **Create new project in workspace**
 1.     Select **Use an execution environment** and there select **JavaSE-1.6**
 1.     Click **Next** to go to the page **Java Settings**
-1.     Click on the tab **Projects** and add **all** 13 Ardor3D projects as listet prior.
+1.     Click on the tab **Projects** and add **all** 13 Ardor3D projects as listed prior.
 1.     Click **Finish**
 
 You should now have a new project called **MyFirstArdor3DProject**.
@@ -151,7 +150,7 @@ Now we will add a new class and copy the **BoxExample** source code into it and 
 1.     Change the line: `box = new Box(“Box”, new Vector3(0, 0, 0), 5, 5, 5);” → “box = new Torus("Torus", 16, 8, 1.0, 2.5);`
 1.     Add the import **com.ardor3d.scenegraph.shape.Torus**
 
-Now run the TorusExample by right clicking on TorusExample.java in the Package Explorer and select “Run as → Java Application”
+Now right click TorusExample in the Package Explorer and select "Configure -> Convert to Maven Project", click “Finish" and then run the TorusExample by right clicking again and selecting “Run as → Java Application”
 
 You should see a donut shaped object now instead of the former box.
 
