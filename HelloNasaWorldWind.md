@@ -1,4 +1,8 @@
 ````Java
+/**
+ * N.B: This source code uses an obsolete unmaintained version of JOGL and isn't compatible with ardor3d-jogl
+ * since its version 0.9
+ */
 public class Ardor3DLayer extends AbstractLayer implements Scene {
     private Node node = null;
     private final boolean useTextures = true;
