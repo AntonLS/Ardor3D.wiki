@@ -28,4 +28,4 @@ Ardor3D is licensed under the opensource “libpng/zlib license”, a license us
 
 Yes, just include the statement  
 `AWTImageLoader.registerLoader();`  
-Into your initialization code and add the ardor3d-awt.jar to the classpath.
+Into your initialization code and add the ardor3d-awt.jar to the classpath. You can replace the above statement by `JoglImageLoader.registerLoader();` and add the ardor3d-jogl.jar to the classpath if you need an AWT-free image loader.
