@@ -5,7 +5,7 @@ We strongly recommend using this method as main method to get the most recent so
 
 ### Prerequisites
 
-1. You will need to have JDK version 6.0 or higher installed. You can get this [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+1. You will need to have JDK version 6.0 or higher installed. You can get this [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Both OpenJDK and Oracle JDK are supported.
 	- After installing it, make sure that the **JAVA_HOME** environment variable is set to the JDK installation folder. Maven uses the JDK set in this variable.
 1. If you already have a running Eclipse, check that [m2e](http://eclipse.org/m2e/) and [EGit](http://www.eclipse.org/egit/) are installed.
 1. If you do not have Eclipse yet, head over to <http://www.eclipse.org> and get the latest stable version of the “Eclipse IDE for Java Developers”. It already comes with m2e and EGit. It's a very simple install, just unzip it and move the resulting “eclipse” folder to your applications directory or similar. That's it.
