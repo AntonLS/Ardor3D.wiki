@@ -6,4 +6,4 @@ Aside from the Ardor3d jars, you need [Google Guava 13.0.1+] (http://code.google
 
 - The latest LWJGL used in Ardor3D can be found at: <http://lwjgl.org/download.php>
 
-- The latest JOGL used in Ardor3D can be found at: <https://github.com/Renanse/Ardor3D/tree/master/trunk/ardor3d-jogl/lib/jogl>
+- The latest JOGL used in Ardor3D can be found at: <http://jogamp.org/deployment/jogamp-current/archive/jogamp-all-platforms.7z>
